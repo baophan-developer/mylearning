@@ -1,9 +1,5 @@
 import { render } from "@testing-library/react";
-import {
-    createMemoryRouter,
-    RouterProvider,
-    type RouteObject,
-} from "react-router-dom";
+import { createMemoryRouter, RouterProvider, type RouteObject } from "react-router-dom";
 import { useProfileStore } from "@/features/profile";
 import type { UserProfile } from "@/features/profile";
 
@@ -16,8 +12,7 @@ export function renderWithProviders(
     initialEntries: string[] = ["/"],
     options: RenderWithProvidersOptions = {},
 ) {
-    const profile =
-        options.profile === undefined ? defaultTestProfile : options.profile;
+    const profile = options.profile === undefined ? defaultTestProfile : options.profile;
     useProfileStore.setState({ profile, hasHydrated: true });
     const router = createMemoryRouter(routes, {
         initialEntries,
@@ -25,10 +20,7 @@ export function renderWithProviders(
     return {
         router,
         ...render(
-            <RouterProvider
-                router={router}
-                future={{ v7_startTransition: true }}
-            />,
+            <RouterProvider router={router} future={{ v7_startTransition: true }} />,
         ),
     };
 }

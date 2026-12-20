@@ -2,22 +2,76 @@ import type { Template } from "../../types";
 import { makeTenseQuestions, type TenseQuestionSpec } from "./presentTenseQuestion";
 
 const questionSpecs: TenseQuestionSpec[] = [
-    { prompt: "Look! The bus ___.", options: ["comes", "is coming", "come", "came"], correct: 1, explanation: "Look! báo hiệu hành động đang xảy ra ngay lúc nói." },
-    { prompt: "I ___ a novel these days.", options: ["read", "am reading", "reads", "have read"], correct: 1, explanation: "These days diễn tả hành động đang diễn ra xung quanh hiện tại." },
-    { prompt: "We ___ to Da Nang tomorrow morning.", options: ["fly", "are flying", "flew", "have flown"], correct: 1, explanation: "Kế hoạch tương lai gần đã sắp xếp dùng hiện tại tiếp diễn." },
-    { prompt: "He ___ always ___ his keys!", options: ["is / losing", "does / lose", "is / lose", "does / losing"], correct: 0, explanation: "Always trong hiện tại tiếp diễn diễn tả lời phàn nàn: is always losing." },
-    { prompt: "Your English ___ better and better.", options: ["gets", "is getting", "get", "got"], correct: 1, explanation: "Sự thay đổi dần dần dùng hiện tại tiếp diễn." },
-    { prompt: "I usually drive, but this week I ___ the bus.", options: ["take", "am taking", "takes", "took"], correct: 1, explanation: "This week và tính tạm thời đối lập với usually dùng hiện tại tiếp diễn." },
-    { prompt: "Which spelling is correct?", options: ["writeing", "writting", "writing", "writeing"], correct: 2, explanation: "Động từ tận cùng bằng e câm bỏ e trước khi thêm -ing: write → writing." },
-    { prompt: "She ___ to me right now.", options: ["is listening", "listens", "listen", "has listened"], correct: 0, explanation: "Right now là dấu hiệu hiện tại tiếp diễn." },
-    { prompt: "I ___ a cup of water now.", options: ["am wanting", "want", "wants", "wanted"], correct: 1, explanation: "Want là stative verb, không dùng ở hiện tại tiếp diễn." },
-    { prompt: "Why ___ you ___ at me?", options: ["do / stare", "are / staring", "is / staring", "have / stared"], correct: 1, explanation: "Hành động đang diễn ra dùng Are you staring...?" },
+    {
+        prompt: "Look! The bus ___.",
+        options: ["comes", "is coming", "come", "came"],
+        correct: 1,
+        explanation: "Look! báo hiệu hành động đang xảy ra ngay lúc nói.",
+    },
+    {
+        prompt: "I ___ a novel these days.",
+        options: ["read", "am reading", "reads", "have read"],
+        correct: 1,
+        explanation: "These days diễn tả hành động đang diễn ra xung quanh hiện tại.",
+    },
+    {
+        prompt: "We ___ to Da Nang tomorrow morning.",
+        options: ["fly", "are flying", "flew", "have flown"],
+        correct: 1,
+        explanation: "Kế hoạch tương lai gần đã sắp xếp dùng hiện tại tiếp diễn.",
+    },
+    {
+        prompt: "He ___ always ___ his keys!",
+        options: ["is / losing", "does / lose", "is / lose", "does / losing"],
+        correct: 0,
+        explanation:
+            "Always trong hiện tại tiếp diễn diễn tả lời phàn nàn: is always losing.",
+    },
+    {
+        prompt: "Your English ___ better and better.",
+        options: ["gets", "is getting", "get", "got"],
+        correct: 1,
+        explanation: "Sự thay đổi dần dần dùng hiện tại tiếp diễn.",
+    },
+    {
+        prompt: "I usually drive, but this week I ___ the bus.",
+        options: ["take", "am taking", "takes", "took"],
+        correct: 1,
+        explanation:
+            "This week và tính tạm thời đối lập với usually dùng hiện tại tiếp diễn.",
+    },
+    {
+        prompt: "Which spelling is correct?",
+        options: ["writeing", "writting", "writing", "writeing"],
+        correct: 2,
+        explanation:
+            "Động từ tận cùng bằng e câm bỏ e trước khi thêm -ing: write → writing.",
+    },
+    {
+        prompt: "She ___ to me right now.",
+        options: ["is listening", "listens", "listen", "has listened"],
+        correct: 0,
+        explanation: "Right now là dấu hiệu hiện tại tiếp diễn.",
+    },
+    {
+        prompt: "I ___ a cup of water now.",
+        options: ["am wanting", "want", "wants", "wanted"],
+        correct: 1,
+        explanation: "Want là stative verb, không dùng ở hiện tại tiếp diễn.",
+    },
+    {
+        prompt: "Why ___ you ___ at me?",
+        options: ["do / stare", "are / staring", "is / staring", "have / stared"],
+        correct: 1,
+        explanation: "Hành động đang diễn ra dùng Are you staring...?",
+    },
 ];
 
 export const presentContinuousTemplate: Template = {
     id: "default-present-continuous",
     title: "Thì hiện tại tiếp diễn (Present Continuous)",
-    description: "Công thức, cách dùng, quy tắc thêm -ing và stative verbs của thì hiện tại tiếp diễn.",
+    description:
+        "Công thức, cách dùng, quy tắc thêm -ing và stative verbs của thì hiện tại tiếp diễn.",
     level: "basic",
     status: "published",
     knowledge: `<h1>Chuyên đề ngữ pháp: Thì hiện tại tiếp diễn (Present Continuous Tense)</h1>

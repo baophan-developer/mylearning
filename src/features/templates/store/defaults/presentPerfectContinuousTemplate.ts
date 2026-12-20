@@ -2,22 +2,88 @@ import type { Template } from "../../types";
 import { makeTenseQuestions, type TenseQuestionSpec } from "./presentTenseQuestion";
 
 const questionSpecs: TenseQuestionSpec[] = [
-    { prompt: "I ___ for the bus for over forty minutes.", options: ["wait", "have been waiting", "am waiting", "waited"], correct: 1, explanation: "For over forty minutes nhấn mạnh quá trình kéo dài đến hiện tại." },
-    { prompt: "How long ___ your sister ___ to play the piano?", options: ["has / been learning", "does / learn", "is / learning", "did / learn"], correct: 0, explanation: "How long hỏi khoảng thời gian liên tục; sister dùng has been learning." },
-    { prompt: "Look at the ground! It ___.", options: ["has been snowing", "snows", "snowed", "is snow"], correct: 0, explanation: "All night và dấu hiệu mặt đất cho thấy hành động kéo dài để lại kết quả hiện tại." },
-    { prompt: "They ___ on this campaign since Monday morning.", options: ["work", "have been working", "are worked", "worked"], correct: 1, explanation: "Since + mốc và hành động vẫn tiếp tục dùng have been working." },
-    { prompt: "Why are your clothes dirty? I ___ my motorbike.", options: ["repair", "have been repairing", "am repaired", "repaired"], correct: 1, explanation: "Hành động vừa diễn ra và để lại dấu hiệu hiện tại dùng hiện tại hoàn thành tiếp diễn." },
-    { prompt: "We ___ emails all morning, and we ___ fifteen so far.", options: ["have been writing / have sent", "write / sent", "have written / send", "are writing / sent"], correct: 0, explanation: "Vế đầu nhấn mạnh quá trình; vế sau nhấn mạnh số lượng kết quả." },
-    { prompt: "We ___ each other since university.", options: ["have been knowing", "have known", "know", "are knowing"], correct: 1, explanation: "Know là stative verb nên dùng hiện tại hoàn thành đơn, không dùng tiếp diễn." },
-    { prompt: "How many cups of coffee ___ you ___ today?", options: ["have / drunk", "have / been drinking", "are / drinking", "did / drink"], correct: 0, explanation: "How many hỏi số lượng kết quả nên dùng have drunk." },
-    { prompt: "They ___ that bridge for two years, and it still isn't finished.", options: ["build", "have built", "have been building", "are building"], correct: 2, explanation: "Nhấn mạnh quá trình kéo dài và chưa hoàn thành dùng have been building." },
-    { prompt: "She ___ three novels by that author this month.", options: ["has been reading", "has read", "reads", "is reading"], correct: 1, explanation: "Three novels nhấn mạnh số lượng đã hoàn thành nên dùng has read." },
+    {
+        prompt: "I ___ for the bus for over forty minutes.",
+        options: ["wait", "have been waiting", "am waiting", "waited"],
+        correct: 1,
+        explanation: "For over forty minutes nhấn mạnh quá trình kéo dài đến hiện tại.",
+    },
+    {
+        prompt: "How long ___ your sister ___ to play the piano?",
+        options: ["has / been learning", "does / learn", "is / learning", "did / learn"],
+        correct: 0,
+        explanation:
+            "How long hỏi khoảng thời gian liên tục; sister dùng has been learning.",
+    },
+    {
+        prompt: "Look at the ground! It ___.",
+        options: ["has been snowing", "snows", "snowed", "is snow"],
+        correct: 0,
+        explanation:
+            "All night và dấu hiệu mặt đất cho thấy hành động kéo dài để lại kết quả hiện tại.",
+    },
+    {
+        prompt: "They ___ on this campaign since Monday morning.",
+        options: ["work", "have been working", "are worked", "worked"],
+        correct: 1,
+        explanation: "Since + mốc và hành động vẫn tiếp tục dùng have been working.",
+    },
+    {
+        prompt: "Why are your clothes dirty? I ___ my motorbike.",
+        options: ["repair", "have been repairing", "am repaired", "repaired"],
+        correct: 1,
+        explanation:
+            "Hành động vừa diễn ra và để lại dấu hiệu hiện tại dùng hiện tại hoàn thành tiếp diễn.",
+    },
+    {
+        prompt: "We ___ emails all morning, and we ___ fifteen so far.",
+        options: [
+            "have been writing / have sent",
+            "write / sent",
+            "have written / send",
+            "are writing / sent",
+        ],
+        correct: 0,
+        explanation: "Vế đầu nhấn mạnh quá trình; vế sau nhấn mạnh số lượng kết quả.",
+    },
+    {
+        prompt: "We ___ each other since university.",
+        options: ["have been knowing", "have known", "know", "are knowing"],
+        correct: 1,
+        explanation:
+            "Know là stative verb nên dùng hiện tại hoàn thành đơn, không dùng tiếp diễn.",
+    },
+    {
+        prompt: "How many cups of coffee ___ you ___ today?",
+        options: [
+            "have / drunk",
+            "have / been drinking",
+            "are / drinking",
+            "did / drink",
+        ],
+        correct: 0,
+        explanation: "How many hỏi số lượng kết quả nên dùng have drunk.",
+    },
+    {
+        prompt: "They ___ that bridge for two years, and it still isn't finished.",
+        options: ["build", "have built", "have been building", "are building"],
+        correct: 2,
+        explanation:
+            "Nhấn mạnh quá trình kéo dài và chưa hoàn thành dùng have been building.",
+    },
+    {
+        prompt: "She ___ three novels by that author this month.",
+        options: ["has been reading", "has read", "reads", "is reading"],
+        correct: 1,
+        explanation: "Three novels nhấn mạnh số lượng đã hoàn thành nên dùng has read.",
+    },
 ];
 
 export const presentPerfectContinuousTemplate: Template = {
     id: "default-present-perfect-continuous",
     title: "Thì hiện tại hoàn thành tiếp diễn (Present Perfect Continuous)",
-    description: "Công thức, cách dùng, dấu hiệu và cách phân biệt hiện tại hoàn thành tiếp diễn với hiện tại hoàn thành.",
+    description:
+        "Công thức, cách dùng, dấu hiệu và cách phân biệt hiện tại hoàn thành tiếp diễn với hiện tại hoàn thành.",
     level: "advanced",
     status: "published",
     knowledge: `<h1>Chuyên đề ngữ pháp: Thì hiện tại hoàn thành tiếp diễn (Present Perfect Continuous)</h1>

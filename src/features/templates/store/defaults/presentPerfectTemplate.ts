@@ -2,22 +2,75 @@ import type { Template } from "../../types";
 import { makeTenseQuestions, type TenseQuestionSpec } from "./presentTenseQuestion";
 
 const questionSpecs: TenseQuestionSpec[] = [
-    { prompt: "I ___ my homework.", options: ["finish", "finished", "have finished", "am finishing"], correct: 2, explanation: "Hành động đã hoàn thành, không nêu thời điểm cụ thể dùng have + V3." },
-    { prompt: "She ___ here for five years.", options: ["lives", "has lived", "lived", "is living"], correct: 1, explanation: "For five years kéo dài đến hiện tại; she dùng has lived." },
-    { prompt: "Someone ___ my bicycle!", options: ["steals", "stole", "has stolen", "is stealing"], correct: 2, explanation: "Nhấn mạnh kết quả hiện tại (không còn xe) dùng hiện tại hoàn thành." },
-    { prompt: "___ you ever ___ to Japan?", options: ["Did / go", "Have / been", "Are / going", "Do / go"], correct: 1, explanation: "Ever hỏi trải nghiệm; dùng Have you ever been...?" },
-    { prompt: "The train has ___ left the station.", options: ["yet", "ever", "just", "since"], correct: 2, explanation: "Just diễn tả hành động vừa mới xảy ra." },
-    { prompt: "Sarah isn't here. She has ___ to the supermarket.", options: ["been", "gone", "been in", "went"], correct: 1, explanation: "Has gone to nghĩa là đã đi và vẫn chưa quay về." },
-    { prompt: "I ___ my key yesterday.", options: ["have lost", "lose", "lost", "am losing"], correct: 2, explanation: "Yesterday là thời điểm quá khứ xác định nên dùng quá khứ đơn." },
-    { prompt: "This is the first time I ___ durian.", options: ["eat", "ate", "have eaten", "am eating"], correct: 2, explanation: "This is the first time + hiện tại hoàn thành." },
-    { prompt: "I ___ him for two months.", options: ["haven't met", "didn't meet", "don't meet", "am not meeting"], correct: 0, explanation: "Khoảng thời gian kéo dài đến hiện tại dùng haven't met." },
-    { prompt: "She started learning English five years ago. = She ___ English for five years.", options: ["learns", "has learned", "learned", "is learning"], correct: 1, explanation: "Started...ago chuyển thành have/has + V3 + for." },
+    {
+        prompt: "I ___ my homework.",
+        options: ["finish", "finished", "have finished", "am finishing"],
+        correct: 2,
+        explanation:
+            "Hành động đã hoàn thành, không nêu thời điểm cụ thể dùng have + V3.",
+    },
+    {
+        prompt: "She ___ here for five years.",
+        options: ["lives", "has lived", "lived", "is living"],
+        correct: 1,
+        explanation: "For five years kéo dài đến hiện tại; she dùng has lived.",
+    },
+    {
+        prompt: "Someone ___ my bicycle!",
+        options: ["steals", "stole", "has stolen", "is stealing"],
+        correct: 2,
+        explanation:
+            "Nhấn mạnh kết quả hiện tại (không còn xe) dùng hiện tại hoàn thành.",
+    },
+    {
+        prompt: "___ you ever ___ to Japan?",
+        options: ["Did / go", "Have / been", "Are / going", "Do / go"],
+        correct: 1,
+        explanation: "Ever hỏi trải nghiệm; dùng Have you ever been...?",
+    },
+    {
+        prompt: "The train has ___ left the station.",
+        options: ["yet", "ever", "just", "since"],
+        correct: 2,
+        explanation: "Just diễn tả hành động vừa mới xảy ra.",
+    },
+    {
+        prompt: "Sarah isn't here. She has ___ to the supermarket.",
+        options: ["been", "gone", "been in", "went"],
+        correct: 1,
+        explanation: "Has gone to nghĩa là đã đi và vẫn chưa quay về.",
+    },
+    {
+        prompt: "I ___ my key yesterday.",
+        options: ["have lost", "lose", "lost", "am losing"],
+        correct: 2,
+        explanation: "Yesterday là thời điểm quá khứ xác định nên dùng quá khứ đơn.",
+    },
+    {
+        prompt: "This is the first time I ___ durian.",
+        options: ["eat", "ate", "have eaten", "am eating"],
+        correct: 2,
+        explanation: "This is the first time + hiện tại hoàn thành.",
+    },
+    {
+        prompt: "I ___ him for two months.",
+        options: ["haven't met", "didn't meet", "don't meet", "am not meeting"],
+        correct: 0,
+        explanation: "Khoảng thời gian kéo dài đến hiện tại dùng haven't met.",
+    },
+    {
+        prompt: "She started learning English five years ago. = She ___ English for five years.",
+        options: ["learns", "has learned", "learned", "is learning"],
+        correct: 1,
+        explanation: "Started...ago chuyển thành have/has + V3 + for.",
+    },
 ];
 
 export const presentPerfectTemplate: Template = {
     id: "default-present-perfect",
     title: "Thì hiện tại hoàn thành (Present Perfect)",
-    description: "Công thức, cách dùng, dấu hiệu, phân biệt gone/been, quá khứ đơn và cấu trúc viết lại câu.",
+    description:
+        "Công thức, cách dùng, dấu hiệu, phân biệt gone/been, quá khứ đơn và cấu trúc viết lại câu.",
     level: "intermediate",
     status: "published",
     knowledge: `<h1>Chuyên đề ngữ pháp: Thì hiện tại hoàn thành (Present Perfect Tense)</h1>

@@ -4,8 +4,9 @@
         "module": "commonjs",
         "moduleResolution": "node",
         "verbatimModuleSyntax": false,
-        "noEmit": false,
+        "noEmit": true,
         "types": ["vite/client", "jest", "node", "@testing-library/jest-dom"]
     },
-    "include": ["src"]
+    "include": ["src/**/*.test.ts", "src/**/*.test.tsx", "src/test"],
+    "exclude": []
 }

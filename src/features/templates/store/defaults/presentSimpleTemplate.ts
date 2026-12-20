@@ -2,22 +2,74 @@ import type { Template } from "../../types";
 import { makeTenseQuestions, type TenseQuestionSpec } from "./presentTenseQuestion";
 
 const questionSpecs: TenseQuestionSpec[] = [
-    { prompt: "She ___ to school by bus every day.", options: ["go", "goes", "is going", "went"], correct: 1, explanation: "Every day diễn tả thói quen; chủ ngữ she dùng goes." },
-    { prompt: "They ___ very friendly.", options: ["is", "am", "are", "be"], correct: 2, explanation: "They đi với động từ to be are." },
-    { prompt: "He ___ coffee.", options: ["don't like", "doesn't likes", "doesn't like", "not like"], correct: 2, explanation: "Phủ định hiện tại đơn dùng does not + động từ nguyên mẫu." },
-    { prompt: "___ you ready for the test?", options: ["Do", "Does", "Are", "Is"], correct: 2, explanation: "Câu hỏi với tính từ ready dùng Are + you." },
-    { prompt: "Water ___ at 100°C.", options: ["boil", "boils", "is boiling", "boiled"], correct: 1, explanation: "Chân lý hiển nhiên dùng hiện tại đơn; water là số ít nên dùng boils." },
-    { prompt: "The train ___ at 7:30 tomorrow morning.", options: ["leave", "is leaving", "leaves", "left"], correct: 2, explanation: "Lịch trình cố định dùng hiện tại đơn: leaves." },
-    { prompt: "If it ___, we will stay at home.", options: ["will rain", "rains", "is raining", "rained"], correct: 1, explanation: "Mệnh đề If loại 1 dùng hiện tại đơn, không dùng will." },
-    { prompt: "My brother often ___ football after school.", options: ["play", "plays", "is playing", "played"], correct: 1, explanation: "Often là dấu hiệu tần suất; my brother là ngôi thứ ba số ít." },
-    { prompt: "Which word has the /ɪz/ ending in the third-person form?", options: ["plays", "runs", "watches", "reads"], correct: 2, explanation: "Watches kết thúc bằng âm gió /tʃ/ nên đuôi -es phát âm /ɪz/." },
-    { prompt: "Where ___ your school?", options: ["do", "does", "is", "are"], correct: 2, explanation: "School là danh từ số ít và câu dùng to be: Where is your school?" },
+    {
+        prompt: "She ___ to school by bus every day.",
+        options: ["go", "goes", "is going", "went"],
+        correct: 1,
+        explanation: "Every day diễn tả thói quen; chủ ngữ she dùng goes.",
+    },
+    {
+        prompt: "They ___ very friendly.",
+        options: ["is", "am", "are", "be"],
+        correct: 2,
+        explanation: "They đi với động từ to be are.",
+    },
+    {
+        prompt: "He ___ coffee.",
+        options: ["don't like", "doesn't likes", "doesn't like", "not like"],
+        correct: 2,
+        explanation: "Phủ định hiện tại đơn dùng does not + động từ nguyên mẫu.",
+    },
+    {
+        prompt: "___ you ready for the test?",
+        options: ["Do", "Does", "Are", "Is"],
+        correct: 2,
+        explanation: "Câu hỏi với tính từ ready dùng Are + you.",
+    },
+    {
+        prompt: "Water ___ at 100°C.",
+        options: ["boil", "boils", "is boiling", "boiled"],
+        correct: 1,
+        explanation:
+            "Chân lý hiển nhiên dùng hiện tại đơn; water là số ít nên dùng boils.",
+    },
+    {
+        prompt: "The train ___ at 7:30 tomorrow morning.",
+        options: ["leave", "is leaving", "leaves", "left"],
+        correct: 2,
+        explanation: "Lịch trình cố định dùng hiện tại đơn: leaves.",
+    },
+    {
+        prompt: "If it ___, we will stay at home.",
+        options: ["will rain", "rains", "is raining", "rained"],
+        correct: 1,
+        explanation: "Mệnh đề If loại 1 dùng hiện tại đơn, không dùng will.",
+    },
+    {
+        prompt: "My brother often ___ football after school.",
+        options: ["play", "plays", "is playing", "played"],
+        correct: 1,
+        explanation: "Often là dấu hiệu tần suất; my brother là ngôi thứ ba số ít.",
+    },
+    {
+        prompt: "Which word has the /ɪz/ ending in the third-person form?",
+        options: ["plays", "runs", "watches", "reads"],
+        correct: 2,
+        explanation: "Watches kết thúc bằng âm gió /tʃ/ nên đuôi -es phát âm /ɪz/.",
+    },
+    {
+        prompt: "Where ___ your school?",
+        options: ["do", "does", "is", "are"],
+        correct: 2,
+        explanation: "School là danh từ số ít và câu dùng to be: Where is your school?",
+    },
 ];
 
 export const presentSimpleTemplate: Template = {
     id: "default-present-simple",
     title: "Thì hiện tại đơn (Present Simple)",
-    description: "Công thức, cách dùng, quy tắc thêm và phát âm -s/-es của thì hiện tại đơn.",
+    description:
+        "Công thức, cách dùng, quy tắc thêm và phát âm -s/-es của thì hiện tại đơn.",
     level: "basic",
     status: "published",
     knowledge: `<h1>Chuyên đề ngữ pháp: Thì hiện tại đơn (Present Simple Tense)</h1>

@@ -1,3 +1,4 @@
+import { adverbsTemplate } from "./defaults/adverbs";
 import { create } from "zustand";
 import { createJSONStorage, persist, type StateStorage } from "zustand/middleware";
 import { storage } from "@/shared/lib/storage";
@@ -22,6 +23,12 @@ import {
     futurePerfectTemplate,
     futureSimpleTemplate,
 } from "./defaults/futureTenseTemplate";
+import { adjectivesTemplate } from "./defaults/adjectives";
+import { prepositionsOfTimeTemplate } from "./defaults/prepositionsOfTime";
+import { prepositionsOfPlaceTemplate } from "./defaults/prepositionsOfPlace";
+import { prepositionsOfDirectionTemplate } from "./defaults/prepositionsOfDirection";
+import { prepositionsOfCauseTemplate } from "./defaults/prepositionsOfCause";
+import { conditionalSentencesTemplate } from "./defaults/conditionalSentences";
 
 const STORAGE_KEY = "english-lesson-templates";
 const PERSIST_VERSION = 2;
@@ -108,6 +115,13 @@ export const useTemplateStore = create<TemplateStore>()(
                 futureContinuousTemplate,
                 futurePerfectTemplate,
                 futurePerfectContinuousTemplate,
+                adjectivesTemplate,
+                adverbsTemplate,
+                prepositionsOfTimeTemplate,
+                prepositionsOfPlaceTemplate,
+                prepositionsOfDirectionTemplate,
+                prepositionsOfCauseTemplate,
+                conditionalSentencesTemplate,
             ],
             addTemplate: (template) =>
                 set((state) => {
